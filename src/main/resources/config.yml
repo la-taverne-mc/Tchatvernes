@@ -1,0 +1,27 @@
+# ==========================================
+#         Configuration Tchatvernes
+# ==========================================
+
+settings:
+  # Temps en minutes avant qu'un joueur soit considéré AFK
+  afk-timer: 5
+
+  # Temps en minutes avant qu'un joueur inactif soit kické (doit être supérieur à afk-timer)
+  kick-timer: 10
+
+  # Message affiché au joueur lors du kick
+  kick-reason: "&cVous avez été exclu pour inactivité prolongée (10 minutes)."
+
+# Messages du système (supporte les codes couleurs avec &)
+messages:
+  # Message envoyé quand un joueur rejoint (laisser vide '' pour désactiver)
+  join: "&8[&a+&8] &7%player% a rejoint la taverne !"
+
+  # Message envoyé quand un joueur quitte
+  leave: "&8[&c-&8] &7%player% a quitté la taverne."
+
+# Permissions :
+# tchatvernes.use    : Utiliser /tv (par défaut tout le monde)
+# tchatvernes.mod    : Créer/Modifier des messages
+# tchatvernes.admin  : Reload la config
+# tchatvernes.antikick : Ne pas être kické pour inactivité

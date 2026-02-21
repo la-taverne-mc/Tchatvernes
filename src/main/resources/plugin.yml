@@ -1,0 +1,25 @@
+name: Tchatvernes
+version: 1.0.0
+main: org.taverne.tchatvernes
+api-version: 1.20
+authors: [IxLikexYoou]
+description: Un gestionnaire de tchat avancé avec GUI et AutoMessages.
+
+commands:
+  tchatvernes:
+    description: Ouvre le menu de gestion du tchat.
+    aliases: [tv, tchat]
+    usage: /tv [reload]
+  afk:
+    description: Se mettre en mode absent.
+
+permissions:
+  tchatvernes.mod:
+    description: Permet de créer et gérer les messages automatiques.
+    default: op
+  tchatvernes.admin:
+    description: Permet de recharger la configuration.
+    default: op
+  tchatvernes.antikick:
+    description: Protège le joueur contre l'exclusion automatique (AFK).
+    default: op
